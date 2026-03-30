@@ -18,6 +18,7 @@ OmniClaw sits between raw wallet infrastructure and production payment flows. In
 | [Architecture](Architecture) | System design, module structure, and data flow |
 | [Compliance Design](Compliance%E2%80%90Design) | Authorization traceability, regulatory alignment, and audit architecture |
 | [API Reference](API%E2%80%90Reference) | Core SDK methods — `pay()`, `simulate()`, `sell()`, and more |
+| [Trust & ERC-8004](Trust%E2%80%90and%E2%80%90ERC%E2%80%908004) | Trust evaluation framework, on-chain signals, and audit requirements |
 | [Contributing Guide](Contributing%E2%80%90Guide) | Development workflow, PR process, coding standards |
 
 ## Key Links
